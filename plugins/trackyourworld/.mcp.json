@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "trackyourworld": {
+      "command": "sh",
+      "args": ["./run-mcp.sh"],
+      "cwd": ".",
+      "env_vars": [
+        "PATH",
+        "HOME",
+        "XDG_CONFIG_HOME",
+        "TRACKYOURWORLD_API_BASE_URL",
+        "TRACKYOURWORLD_TOKEN"
+      ]
+    }
+  }
+}
