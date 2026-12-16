@@ -1,0 +1,30 @@
+{
+  "name": "trackyourworld",
+  "version": "0.3.0",
+  "description": "免登录找同行队伍，逐站核对日期、预算和余位。登录后可查询旅伴匹配，发布或修改个人匹配计划。",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "星迹 TrackYourWorld",
+    "shortDescription": "按路线和日期找旅行搭子，核对预算和余位",
+    "longDescription": "在星迹公开广场按目的地和出行日期找同行队伍，查看沿途各站、预算和余位。登录后可查同事圈、校友圈和一对一匹配，按指定范围发布或修改个人匹配计划。申请入队和分享联系方式由本人在星迹完成。本地版需要 Node.js 22.12 或更新版本。",
+    "developerName": "TrackYourWorld",
+    "category": "Travel",
+    "websiteURL": "https://github.com/hoverhua/trackyourworld-tools",
+    "supportURL": "https://api.trackyourworld.cn/support",
+    "termsOfServiceURL": "https://api.trackyourworld.cn/terms",
+    "privacyPolicyURL": "https://github.com/hoverhua/trackyourworld-tools/blob/main/PRIVACY.md",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "brandColor": "#2855B5",
+    "defaultPrompt": [
+      "星迹广场最近有哪些队伍在找搭子？列出日期、路线和余位。",
+      "帮我看看下个月去南宁的队伍，核对在哪几天会到当地。",
+      "查我的同行计划和旅伴匹配，先不要修改。"
+    ],
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  }
+}
