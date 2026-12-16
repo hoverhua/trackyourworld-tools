@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "servers": {
+      "trackyourworld": {
+        "type": "remote",
+        "url": "https://api.trackyourworld.cn/mcp",
+        "oauth": false
+      }
+    }
+  }
+}

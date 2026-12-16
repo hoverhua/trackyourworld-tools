@@ -1,0 +1,18 @@
+{
+  "name": "trackyourworld-public",
+  "version": "0.4.0",
+  "description": "Find public travel groups by date and place. Check individual stops, per-person budgets and remaining spots on TrackYourWorld. No sign-in required.",
+  "license": "MIT",
+  "homepage": "https://github.com/hoverhua/trackyourworld-tools",
+  "interface": {
+    "displayName": "星迹公开同行",
+    "shortDescription": "查公开旅行招募和逐站时间、预算、余位",
+    "developerName": "TrackYourWorld"
+  },
+  "skills": "./skills/",
+  "mcpServers": {
+    "trackyourworld": {
+      "url": "https://api.trackyourworld.cn/mcp"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hoverhua/trackyourworld",
+  "title": "TrackYourWorld · 星迹公开同行",
+  "description": "Find open travel groups by place and date. Check each stop, budget and remaining spots. Read only.",
+  "repository": {
+    "url": "https://github.com/hoverhua/trackyourworld-tools",
+    "source": "github"
+  },
+  "version": "0.3.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.trackyourworld.cn/mcp"
+    }
+  ]
+}

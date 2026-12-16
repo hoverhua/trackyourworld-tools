@@ -1,0 +1,5 @@
+{
+  "name": "trackyourworld",
+  "type": "streamableHttp",
+  "baseUrl": "https://api.trackyourworld.cn/mcp"
+}

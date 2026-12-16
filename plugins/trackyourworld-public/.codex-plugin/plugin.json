@@ -1,6 +1,6 @@
 {
   "name": "trackyourworld-public",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "查找星迹公开招募的旅行队伍，按目的地和出行日期筛选，核对沿途停靠时间、每人预算和剩余名额。无需登录。仅能读取游客可见的行程，不能代为申请、查询联系人或修改计划。",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",

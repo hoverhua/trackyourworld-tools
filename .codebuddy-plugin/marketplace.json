@@ -1,0 +1,17 @@
+{
+  "name": "trackyourworld",
+  "owner": {
+    "name": "TrackYourWorld"
+  },
+  "metadata": {
+    "description": "Find public travel groups by date and place. Check individual stops, per-person budgets and remaining spots on TrackYourWorld. No sign-in required.",
+    "version": "0.4.0"
+  },
+  "plugins": [
+    {
+      "name": "trackyourworld-public",
+      "source": "./plugins/codebuddy",
+      "description": "Find public travel groups by date and place. Check individual stops, per-person budgets and remaining spots on TrackYourWorld. No sign-in required."
+    }
+  ]
+}

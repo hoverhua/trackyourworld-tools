@@ -4,6 +4,7 @@ import { mkdir, mkdtemp, readFile, rename, rm, writeFile } from 'node:fs/promise
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildPublicPlugin, publicFiles } from './prepare-directory.mjs';
+import { packClients } from './pack-clients.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dist = join(root, 'dist');
@@ -37,8 +38,9 @@ try {
   const [{ filename: tarName }] = JSON.parse(result);
   execFileSync('zip', ['-q', '-X', join(staging, zipName), ...pluginFiles], { cwd: root });
   const draft = await buildPublicPlugin(root, staging);
+  const clients = await packClients(staging);
   const sums = [];
-  for (const name of [tarName, zipName, draft]) {
+  for (const name of [tarName, zipName, ...clients, draft]) {
     const hash = createHash('sha256').update(await readFile(join(staging, name))).digest('hex');
     if (name !== draft) sums.push(hash + '  ' + name);
     await rename(join(staging, name), join(dist, name));

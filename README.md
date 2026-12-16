@@ -1,10 +1,24 @@
 # 星迹 TrackYourWorld
 
-**找日期和路线都合适的旅行搭子。** 在 Codex 里查公开队伍，逐站核对时间、预算和余位。看公开招募免登录。个人匹配和计划管理使用你自己的星迹账号。
+**找日期和路线都合适的旅行搭子。** 在 AI 客户端里查公开队伍，逐站核对时间、预算和余位。看公开招募免登录。个人匹配和计划管理使用你自己的星迹账号。
 
-Find travel companions on TrackYourWorld. Check public trips, stop dates, budgets and availability with Codex, MCP or the CLI. Public search needs no account.
+Find travel companions on TrackYourWorld. Check public trips, stop dates, budgets and availability with your AI assistant, MCP or the CLI. Public search needs no TrackYourWorld account.
 
 [下载安装包](https://github.com/hoverhua/trackyourworld-tools/releases/latest) · [数据如何使用](https://github.com/hoverhua/trackyourworld-tools/blob/main/PRIVACY.md) · [帮助与支持](https://api.trackyourworld.cn/support) · [MIT](https://github.com/hoverhua/trackyourworld-tools/blob/main/LICENSE)
+
+## 选择客户端
+
+[多客户端安装指南 / Installation guide](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md) 提供可复制的命令、分版本配置和离线包。这里的插件市场由星迹在 GitHub 维护，添加来源后即可使用。
+
+| 客户端 | 安装方式 |
+| --- | --- |
+| [Codex](#在-codex-中使用) | 自定义插件市场，可选公开版和完整版 |
+| [Claude Code](clients/README.md#claude-code) · [腾讯 CodeBuddy](clients/README.md#codebuddy) · [Qoder](clients/README.md#qoder) | 添加 GitHub 市场，安装星迹公开同行 |
+| [Cursor](clients/README.md#cursor) · [OpenCode](clients/README.md#opencode) | 通过远程 MCP 查询，可加装找搭子 Skill |
+| [Kimi Code](clients/README.md#kimi-code) · [Qwen Code](clients/README.md#qwen-code) | Kimi 自定义市场、插件 ZIP 或通义扩展 |
+| [TRAE 国内版](clients/README.md#trae) · [Cherry Studio](clients/README.md#cherry-studio) · [WorkBuddy](clients/README.md#workbuddy) | 连接公开 MCP 或添加第三方市场 |
+
+只需工具时，可直接用 Streamable HTTP 连接 `https://api.trackyourworld.cn/mcp`。同一客户端选一种方式即可。
 
 ## 在 Codex 中使用
 
@@ -40,10 +54,10 @@ codex plugin add trackyourworld@trackyourworld
 <details>
 <summary>从 ZIP 安装、检查状态和升级</summary>
 
-下载发行版的 `trackyourworld-codex-plugin-0.3.0.zip`，在文件所在目录运行以下命令。保留解压后的目录作为本地插件源。
+下载发行版的 `trackyourworld-codex-plugin-0.4.0.zip`，在文件所在目录运行以下命令。保留解压后的目录作为本地插件源。
 
 ```sh
-unzip trackyourworld-codex-plugin-0.3.0.zip -d trackyourworld-marketplace
+unzip trackyourworld-codex-plugin-0.4.0.zip -d trackyourworld-marketplace
 codex plugin marketplace add "$PWD/trackyourworld-marketplace"
 codex plugin add trackyourworld-public@trackyourworld
 codex plugin list --marketplace trackyourworld
@@ -68,7 +82,7 @@ codex mcp add trackyourworld --url https://api.trackyourworld.cn/mcp
 只需要 Codex 插件的用户可以跳过这一节。需要命令行或其他 MCP 客户端时，在下载的工具包所在目录运行以下命令。
 
 ```sh
-npm install --global --prefix "$HOME/.local" ./trackyourworld-tools-0.3.0.tgz
+npm install --global --prefix "$HOME/.local" ./trackyourworld-tools-0.4.0.tgz
 export PATH="$HOME/.local/bin:$PATH"
 trackyourworld help
 trackyourworld search-trips
@@ -147,10 +161,11 @@ MCP 的 `update_plan` 必须传入刚读取的 `expectedUpdatedAt`。修改行�
 npm ci
 npm test
 npm run pack:release
+npm run check:clients
 npm run check:plugin
 ```
 
-打包使用系统的 `zip`。最后一步需要 `unzip` 和 Codex CLI，在临时用户目录里从 ZIP 安装并启动 MCP。追加 `-- --online` 可联机检查公开查询。追加 `-- --github --online` 可改为从公开 GitHub 仓库安装。
+打包使用系统的 `zip`。`check:clients` 使用 `unzip` 检查发行文件、目录结构和校验值。`check:plugin` 另需 Codex CLI，在临时用户目录里从 ZIP 安装并启动 MCP。两项检查都可追加 `-- --online` 联机验证公开查询。`check:plugin` 追加 `-- --github --online` 可改为从公开 GitHub 仓库安装。
 
 运行 `npm run start:public` 可在 `http://127.0.0.1:3031/mcp` 测试无状态 Streamable HTTP 服务，只提供三个游客只读工具。该进程不需要登录或数据库。通过 `TRACKYOURWORLD_PUBLIC_API_BASE_URL` 配置数据源，`TRACKYOURWORLD_PUBLIC_HOST` 设置受信任的部署主机名。面向公网时需使用 HTTPS 反向代理。带 `directory-draft` 的 ZIP 是远程目录送审草稿，仅包含游客查询和对应 Skill，不能当作本地市场包安装。
 

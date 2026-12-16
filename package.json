@@ -1,6 +1,6 @@
 {
   "name": "trackyourworld-tools",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "星迹 TrackYourWorld 旅行搭子搜索、行程匹配、足迹 CLI 与 MCP",
   "type": "module",
   "bin": {
@@ -19,6 +19,8 @@
   "scripts": {
     "test": "node --test test/*.test.mjs",
     "build:plugin": "node scripts/build-plugin.mjs",
+    "build:clients": "node scripts/build-clients.mjs",
+    "check:clients": "node scripts/check-clients.mjs",
     "start:public": "node bin/public-mcp.mjs",
     "build:gateway": "node scripts/build-plugin.mjs --gateway",
     "check:plugin": "node scripts/check-plugin.mjs",

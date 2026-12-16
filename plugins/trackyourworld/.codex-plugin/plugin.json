@@ -1,6 +1,6 @@
 {
   "name": "trackyourworld",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "免登录找同行队伍，逐站核对日期、预算和余位。登录后可查询旅伴匹配，发布或修改个人匹配计划。",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",

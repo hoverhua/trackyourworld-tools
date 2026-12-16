@@ -1,0 +1,11 @@
+{
+  "version": "2",
+  "plugins": [
+    {
+      "id": "trackyourworld-public",
+      "displayName": "星迹公开同行",
+      "description": "Find public travel groups by date and place. Check individual stops, per-person budgets and remaining spots on TrackYourWorld. No sign-in required.",
+      "source": "https://github.com/hoverhua/trackyourworld-tools/releases/download/v0.4.0/trackyourworld-kimi-0.4.0.zip"
+    }
+  ]
+}

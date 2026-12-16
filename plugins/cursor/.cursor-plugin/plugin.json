@@ -1,0 +1,19 @@
+{
+  "name": "trackyourworld-public",
+  "version": "0.4.0",
+  "description": "Find public travel groups by date and place. Check individual stops, per-person budgets and remaining spots on TrackYourWorld. No sign-in required.",
+  "author": {
+    "name": "TrackYourWorld"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/hoverhua/trackyourworld-tools",
+  "repository": "https://github.com/hoverhua/trackyourworld-tools",
+  "keywords": [
+    "travel",
+    "travel-companions",
+    "itinerary",
+    "mcp"
+  ],
+  "displayName": "星迹公开同行",
+  "logo": "assets/icon.png"
+}
