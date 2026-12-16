@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "trackyourworld-public": {
+      "url": "https://api.trackyourworld.cn/mcp"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "trackyourworld-public",
+  "version": "0.3.0",
+  "description": "查找星迹公开招募的旅行队伍，按目的地和出行日期筛选，核对沿途停靠时间、每人预算和剩余名额。无需登录。仅能读取游客可见的行程，不能代为申请、查询联系人或修改计划。",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "星迹公开同行",
+    "shortDescription": "按路线和日期找旅行搭子，核对预算和余位",
+    "longDescription": "查找星迹公开招募的旅行队伍，按目的地和出行日期筛选，核对沿途停靠时间、每人预算和剩余名额。无需登录。仅能读取游客可见的行程，不能代为申请、查询联系人或修改计划。",
+    "developerName": "TrackYourWorld",
+    "category": "Travel",
+    "websiteURL": "https://github.com/hoverhua/trackyourworld-tools",
+    "supportURL": "https://api.trackyourworld.cn/support",
+    "termsOfServiceURL": "https://api.trackyourworld.cn/terms",
+    "privacyPolicyURL": "https://github.com/hoverhua/trackyourworld-tools/blob/main/PRIVACY.md",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "brandColor": "#2855B5",
+    "defaultPrompt": [
+      "星迹广场最近有哪些队伍在找搭子？列出日期、路线和余位。",
+      "帮我看看下个月去南宁的队伍，核对在哪几天会到当地。"
+    ],
+    "capabilities": [
+      "Read"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+interface:
+  display_name: "星迹 · 我的同行计划"
+  short_description: "查询个人旅伴匹配、同事与校友圈招募，按需管理自己的匹配计划"
+  default_prompt: "用 $match-my-trip 查我的星迹匹配计划，列出与我行程重叠的旅伴，先不做修改。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "trackyourworld"
+      description: "读取本机登录状态、圈子与匹配，按授权管理计划"
+      transport: "stdio"

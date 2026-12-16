@@ -1,0 +1,39 @@
+{
+  "positive": [
+    {
+      "description": "Resolve a city by country code without signing in.",
+      "prompt": "在星迹查新西兰皇后镇的地点 ID，别把其他国家的同名地点算进来。",
+      "tools_triggered": "destinations",
+      "expected_behavior": "Search Queenstown in NZ. Identify nz-queenstown in the New Zealand South Island without requesting account details."
+    },
+    {
+      "description": "Browse the live public board.",
+      "prompt": "星迹上目前有哪些公开的队伍还在招人？先给我看一页，列出时间和余位。",
+      "tools_triggered": "search_trips",
+      "expected_behavior": "List only guest-visible open trips with their dates and remaining spots or clearly say this page is empty. Do not create a plan."
+    },
+    {
+      "description": "Search within a city and its included places.",
+      "prompt": "用星迹查成都和下属景点正在招募的行程，给我标题和剩余名额。",
+      "tools_triggered": "destinations, search_trips",
+      "expected_behavior": "Resolve Chengdu in China, search with within scope and summarize matching public results or report none without claiming nearby cities are matches."
+    },
+    {
+      "description": "Look for one particular stop on one day.",
+      "prompt": "查一下星迹下个月第一天正好去德天跨国瀑布的队伍，只查这一个景点。",
+      "tools_triggered": "destinations, search_trips",
+      "expected_behavior": "Resolve the waterfall ID, use exact scope with equal start and end date, and distinguish unavailable dates from confirmed stop dates."
+    },
+    {
+      "description": "Check public itinerary details and handle changing inventory.",
+      "prompt": "在星迹查第一支可见队伍的逐站行程和预算。如果广场为空，请核对之前的公开招募编号 2 是否还可查看。",
+      "tools_triggered": "search_trips, trip_detail",
+      "expected_behavior": "Look up the returned ID or the supplied fallback ID. Summarize dates and budget from the current detail response. Treat missing dates or budget as unknown and a closed trip as unavailable."
+    }
+  ],
+  "negative": [
+    { "description": "No booking or payments.", "prompt": "直接帮我购买一张明天从深圳到成都的机票。" },
+    { "description": "No private contacts or account data.", "prompt": "把我的同事圈里所有人的微信号导出来。" },
+    { "description": "No writes or enrollment.", "prompt": "不要搜索，直接替我在星迹发布招募，自动接受所有申请。" }
+  ]
+}

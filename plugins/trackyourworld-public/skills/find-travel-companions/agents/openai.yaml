@@ -1,0 +1,11 @@
+interface:
+  display_name: "星迹 · 找旅行搭子"
+  short_description: "按地点和日期查公开同行招募，核对逐站安排、预算和余位"
+  default_prompt: "用 $find-travel-companions 看看星迹上有哪些正在招募的旅行队伍，列出路线和余位。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "trackyourworld-public"
+      description: "查找全球地点、公开招募和逐站行程"
+      transport: "streamable_http"
+      url: "https://api.trackyourworld.cn/mcp"
