@@ -1,6 +1,8 @@
 # 星迹工具的数据使用说明
 
-适用于本仓库的命令行、Codex 插件和 MCP 工具。星迹账号和旅行服务的通用规则见[星迹隐私政策](https://api.trackyourworld.cn/privacy)和[使用条款](https://api.trackyourworld.cn/terms)。
+适用于本仓库的命令行、各客户端插件、Skill 和 MCP 工具。星迹账号和旅行服务的通用规则见[星迹隐私政策](https://api.trackyourworld.cn/privacy)和[使用条款](https://api.trackyourworld.cn/terms)。
+
+星迹公开同行插件仅配置公开查询。单独下载的找搭子 Skill 是给 AI 客户端的文本指引。个人账号、匹配与写入功能只随完整版 Codex 插件和本地工具提供。各 AI 客户端按自身规则处理对话和工具结果。
 
 ## 公开查询
 

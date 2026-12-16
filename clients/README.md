@@ -10,6 +10,8 @@
 
 **For other clients** choose Streamable HTTP, name the server `trackyourworld`, enter `https://api.trackyourworld.cn/mcp` and leave authentication empty. Ask “Find open trips on TrackYourWorld with room for two and check the dates of each stop.” The public server has three read-only tools. Choose one integration per client.
 
+在[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=trackyourworld) 可核对服务名 `io.github.hoverhua/trackyourworld`、[服务版本及地址](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hoverhua%2Ftrackyourworld/versions/latest)。登记公开 MCP 与各客户端的官方插件市场审核相互独立。
+
 ## Codex
 
 在终端添加星迹维护的[自定义市场](https://developers.openai.com/plugins/build/plugins#add-a-marketplace-from-the-cli)，然后安装公开版。
@@ -85,6 +87,12 @@ codebuddy plugin install trackyourworld-public@trackyourworld
 ```sh
 qodercli plugin marketplace add hoverhua/trackyourworld-tools
 qodercli plugin install trackyourworld-public@trackyourworld
+```
+
+若只需要固定版本，也可以在终端直接从 ZIP 安装。
+
+```sh
+qodercli plugin install https://github.com/hoverhua/trackyourworld-tools/releases/download/v0.4.0/trackyourworld-qoder-0.4.0.zip
 ```
 
 运行 `qodercli plugin list` 核对启用状态。需要单独配置 MCP 时，可改用 `qodercli mcp add --transport http trackyourworld https://api.trackyourworld.cn/mcp`。

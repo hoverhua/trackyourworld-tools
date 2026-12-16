@@ -13,12 +13,12 @@ Find travel companions on TrackYourWorld. Check public trips, stop dates, budget
 | 客户端 | 安装方式 |
 | --- | --- |
 | [Codex](#在-codex-中使用) | 自定义插件市场，可选公开版和完整版 |
-| [Claude Code](clients/README.md#claude-code) · [腾讯 CodeBuddy](clients/README.md#codebuddy) · [Qoder](clients/README.md#qoder) | 添加 GitHub 市场，安装星迹公开同行 |
-| [Cursor](clients/README.md#cursor) · [OpenCode](clients/README.md#opencode) | 通过远程 MCP 查询，可加装找搭子 Skill |
-| [Kimi Code](clients/README.md#kimi-code) · [Qwen Code](clients/README.md#qwen-code) | Kimi 自定义市场、插件 ZIP 或通义扩展 |
-| [TRAE 国内版](clients/README.md#trae) · [Cherry Studio](clients/README.md#cherry-studio) · [WorkBuddy](clients/README.md#workbuddy) | 连接公开 MCP 或添加第三方市场 |
+| [Claude Code](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md#claude-code) · [腾讯 CodeBuddy](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md#codebuddy) · [Qoder](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md#qoder) | 添加 GitHub 市场，安装星迹公开同行 |
+| [Cursor](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md#cursor) · [OpenCode](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md#opencode) | 通过远程 MCP 查询，可加装找搭子 Skill |
+| [Kimi Code](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md#kimi-code) · [Qwen Code](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md#qwen-code) | Kimi 自定义市场、插件 ZIP 或通义扩展 |
+| [TRAE 国内版](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md#trae) · [Cherry Studio](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md#cherry-studio) · [WorkBuddy](https://github.com/hoverhua/trackyourworld-tools/blob/main/clients/README.md#workbuddy) | 连接公开 MCP 或添加第三方市场 |
 
-只需工具时，可直接用 Streamable HTTP 连接 `https://api.trackyourworld.cn/mcp`。同一客户端选一种方式即可。
+只需工具时，可直接用 Streamable HTTP 连接 `https://api.trackyourworld.cn/mcp`。在 [官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=trackyourworld) 搜索 `trackyourworld`，核对发布名 `io.github.hoverhua/trackyourworld`。客户端包与托管服务分别管理版本。同一客户端选一种方式即可。
 
 ## 在 Codex 中使用
 
